@@ -14,7 +14,7 @@
 
 ## 下载
 
-最新安装包：[Music-1.0-beta7.13-qq-unsigned.hap](https://github.com/faguangdeyueliang/Music/blob/main/Music-1.0-beta7.13-qq-unsigned.hap)
+最新版下载：[Music 1.0-beta7.13](https://github.com/faguangdeyueliang/Music/releases/tag/v1.0-beta7.13)（在页面下方 Assets 里下载 .hap 安装包）
 
 > 安装包为未签名 HAP，需自行签名后安装。升级前建议先在应用内导出备份，不要先卸载。
 
