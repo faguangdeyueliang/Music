@@ -19,7 +19,7 @@
 ## 下载
 
 
-最新版下载：[Music 1.0.0](https://github.com/faguangdeyueliang/Music/releases/tag/v1.0.0-database)（在页面下方 Assets 里下载 .hap 安装包）
+最新版下载：[Music 1.0.1](https://github.com/faguangdeyueliang/Music/releases/tag/v1.0.1)（在页面下方 Assets 里下载 .hap 安装包）
 
 
 > 安装包为未签名 HAP，需自行签名后安装。升级前建议先在应用内导出备份，不要先卸载。
@@ -28,6 +28,6 @@
 ## 版本
 
 
-- 当前版本：1.0.0 (code 10168)
+- 当前版本：1.0.1 (code 10183)
 - 包名：com.sd.music
 - 适用：HarmonyOS 设备
